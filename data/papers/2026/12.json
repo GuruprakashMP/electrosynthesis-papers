@@ -1,5 +1,35 @@
 [
  {
+  "id": "de68db36728ea953",
+  "title": "Reaction engineering enables a constant-voltage alternative to rapid alternating polarity in organic electrosynthesis",
+  "authors": [
+   "M. K. Kelly",
+   "Md Asmaul Hoque",
+   "Luana Cardinale",
+   "Shannon S. Stahl",
+   "Marcel Schreier"
+  ],
+  "journal": "Nature Chemical Engineering",
+  "publisher": "Springer Science+Business Media",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.1038/s44286-026-00479-9",
+  "url": "https://doi.org/10.1038/s44286-026-00479-9",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis",
+   "Organic Electrosynthesis"
+  ],
+  "relevance_score": 66,
+  "affiliations": [
+   "University of Wisconsin–Madison"
+  ],
+  "added": "2026-12-05"
+ },
+ {
   "id": "712e8d4a6471e2e1",
   "title": "Electrochemical Dehydrogenative C(sp3)-C(sp3) Coupling of Tetrahydroquinolines With Active Methylene Compounds.",
   "authors": [
@@ -32,6 +62,67 @@
   "relevance_score": 78,
   "affiliations": [],
   "added": "2026-12-01"
+ },
+ {
+  "id": "6feb9ae103008049",
+  "title": "Effect of solution conductivity on the anodic oxidation of diuron in secondary effluent",
+  "authors": [
+   "IZIS SCUTARI"
+  ],
+  "journal": "Mendeley Data",
+  "publisher": "",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.17632/2cv58rhcz4",
+  "url": "https://doi.org/10.17632/2cv58rhcz4",
+  "source": "openalex",
+  "categories": [
+   "Anodic Oxidation"
+  ],
+  "tags": [
+   "Anodic Oxidation"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-05"
+ },
+ {
+  "id": "fc050dde7fa13ab1",
+  "title": "Electrochemical Decarboxylative Fluorination Using Sulfur Hexafluoride as the Fluorine Source",
+  "authors": [
+   "Saimi Naibijiang",
+   "Ruo-Xing Jin",
+   "Chenhui Jiang",
+   "Xi-Sheng Wang",
+   "Abulikemu Abudu Rexit"
+  ],
+  "journal": "Organic Letters",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-03",
+  "year": 2026,
+  "doi": "10.1021/acs.orglett.6c04122",
+  "url": "https://doi.org/10.1021/acs.orglett.6c04122",
+  "source": "openalex",
+  "categories": [
+   "Decarboxylative & Radical Reactions",
+   "Cathodic Reduction",
+   "Green & Sustainable Electrosynthesis"
+  ],
+  "tags": [
+   "Atom Economy",
+   "Cathodic Reduction",
+   "Decarboxylative",
+   "Electrochemical Decarboxylation",
+   "Electrochemically Driven",
+   "Electroreductive",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 90,
+  "affiliations": [
+   "Xinjiang Normal University",
+   "University of Science and Technology of China"
+  ],
+  "added": "2026-12-05"
  },
  {
   "id": "8bf04cc543b86499",
