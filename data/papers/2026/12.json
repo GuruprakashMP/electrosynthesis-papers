@@ -1,5 +1,100 @@
 [
  {
+  "id": "98f2a294781f72fb",
+  "title": "Model employed for the gaussian process fit with RBF kernel on diazo flow electrosynthesis data.",
+  "authors": [
+   "Filippo Begal"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-12-07",
+  "year": 2026,
+  "doi": "10.5281/zenodo.24938463",
+  "url": "https://doi.org/10.5281/zenodo.24938463",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Fraunhofer Institute for Chemical Technology"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "86f9dc8db8612485",
+  "title": "Sustainable Refractory Metal Extraction via Molten Salt Electrolysis: A Perspective",
+  "authors": [
+   "Jialiang An",
+   "Shen Mao",
+   "Jintao Zhang",
+   "Xuefeng Zhang",
+   "Handong Jiao",
+   "Linbo Li"
+  ],
+  "journal": "ACS Sustainable Resource Management",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-07",
+  "year": 2026,
+  "doi": "10.1021/acssusresmgt.6c00710",
+  "url": "https://doi.org/10.1021/acssusresmgt.6c00710",
+  "source": "openalex",
+  "categories": [
+   "Cathodic Reduction",
+   "Mechanism & Electroanalysis"
+  ],
+  "tags": [
+   "Cathodic Reduction",
+   "Electrolysis",
+   "Mechanism"
+  ],
+  "relevance_score": 57,
+  "affiliations": [
+   "Xi'an University of Architecture and Technology",
+   "Northwest Institute For Non-Ferrous Metal Research",
+   "Beijing Institute of Technology"
+  ],
+  "added": "2026-12-08"
+ },
+ {
+  "id": "75e9ee9fe9de3f01",
+  "title": "Coupling Oxygen Reduction to Alkene Epoxidation with a Manganese Salophen Catalyst",
+  "authors": [
+   "Nadira Parvin Lata",
+   "Prajal Chhetri",
+   "Ritabrata Mondal",
+   "Mihir Chavda",
+   "Vaidehi Patel",
+   "Xin Zheng",
+   "Justin T. Mohr",
+   "Neal P. Mankad",
+   "Ksenija D. Glusac"
+  ],
+  "journal": "Journal of the American Chemical Society",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-07",
+  "year": 2026,
+  "doi": "10.1021/jacs.6c20375",
+  "url": "https://doi.org/10.1021/jacs.6c20375",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Alkenes",
+   "Electrosynthesis"
+  ],
+  "relevance_score": 41,
+  "affiliations": [
+   "Argonne National Laboratory",
+   "University of Illinois Chicago"
+  ],
+  "added": "2026-12-08"
+ },
+ {
   "id": "ec9f4eb36f85e0ea",
   "title": "Electrochemical Synthesis of Bis(difluoromethylated) Allenes Enabled by a Heterobifunctional Difluoromethylating Reagent.",
   "authors": [
