@@ -1,5 +1,73 @@
 [
  {
+  "id": "f180e0ec57113fa9",
+  "title": "Anions Effect Enabling High-Selectivity Synthesis of Dihydroxyacetone From Glycerol Photoelectrooxidation.",
+  "authors": [
+   "Yang M",
+   "Ji X",
+   "Xiao P",
+   "Zhou M",
+   "Zhang Y."
+  ],
+  "journal": "Angewandte Chemie (International ed. in English)",
+  "publisher": "",
+  "published": "2026-12-09",
+  "year": 2026,
+  "doi": "10.1002/anie.4444619",
+  "url": "https://doi.org/10.1002/anie.4444619",
+  "source": "europepmc",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis",
+   "Regioselectivity"
+  ],
+  "relevance_score": 48,
+  "affiliations": [],
+  "added": "2026-12-09"
+ },
+ {
+  "id": "cb70f87b854354f4",
+  "title": "Recent Advances in Electrochemical Direct Synthesis of Functionalized Nitrogen-Containing Heterocycles",
+  "authors": [
+   "Emanuele Cartamina",
+   "Sara Colombo",
+   "Camilla Loro",
+   "Gianluigi Broggini"
+  ],
+  "journal": "Catalysts",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "published": "2026-12-08",
+  "year": 2026,
+  "doi": "10.3390/catal16121106",
+  "url": "https://doi.org/10.3390/catal16121106",
+  "source": "openalex",
+  "categories": [
+   "Heterocycle Synthesis",
+   "Mechanism & Electroanalysis",
+   "Decarboxylative & Radical Reactions",
+   "Green & Sustainable Electrosynthesis"
+  ],
+  "tags": [
+   "Alkenes",
+   "Alkynes",
+   "Arenes",
+   "Atom Economy",
+   "Electrosynthesis",
+   "FG Tolerance",
+   "Heterocycles",
+   "Organic Electrosynthesis",
+   "Radical Cation",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 94,
+  "affiliations": [
+   "University of Insubria"
+  ],
+  "added": "2026-12-09"
+ },
+ {
   "id": "98f2a294781f72fb",
   "title": "Model employed for the gaussian process fit with RBF kernel on diazo flow electrosynthesis data.",
   "authors": [
