@@ -1,5 +1,33 @@
 [
  {
+  "id": "84e9d89482b1260b",
+  "title": "Electrochemically Divergent α-C-H Halogenation of Ketimines.",
+  "authors": [
+   "Yoonji Heo",
+   "Dongwook Kim",
+   "Min Kim",
+   "Isaac Choi"
+  ],
+  "journal": "Organic letters",
+  "publisher": "",
+  "published": "2026-12-10",
+  "year": 2026,
+  "doi": "10.1021/acs.orglett.6c04721",
+  "url": "https://doi.org/10.1021/acs.orglett.6c04721",
+  "source": "pubmed",
+  "categories": [
+   "Anodic Oxidation",
+   "Decarboxylative & Radical Reactions"
+  ],
+  "tags": [
+   "Anodic Oxidation",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 48,
+  "affiliations": [],
+  "added": "2026-12-10"
+ },
+ {
   "id": "f180e0ec57113fa9",
   "title": "Anions Effect Enabling High-Selectivity Synthesis of Dihydroxyacetone From Glycerol Photoelectrooxidation.",
   "authors": [
@@ -66,6 +94,42 @@
    "University of Insubria"
   ],
   "added": "2026-12-09"
+ },
+ {
+  "id": "327df04361b0403c",
+  "title": "Late-Stage Electrochemical Diversification of Self- Assembling Coiled Coil Peptides",
+  "authors": [
+   "Esteban Suárez-Picado",
+   "Lucy Gloag",
+   "Winfrey Pui Yee Hoo",
+   "Julien Tailhades",
+   "Max J. Cryle",
+   "Lara R. Malins"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-08",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15013590/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15013590/v1",
+  "source": "openalex",
+  "categories": [
+   "Anodic Oxidation",
+   "Late-Stage Functionalization & Medicinal Chemistry"
+  ],
+  "tags": [
+   "Alkynes",
+   "Anodic Oxidation",
+   "Late-Stage Functionalization"
+  ],
+  "relevance_score": 60,
+  "affiliations": [
+   "Australian National University",
+   "Australian Research Council",
+   "ARC Centre of Excellence for Innovations in Peptide and Protein Science",
+   "Monash University"
+  ],
+  "added": "2026-12-10"
  },
  {
   "id": "98f2a294781f72fb",
