@@ -1,5 +1,77 @@
 [
  {
+  "id": "fd69388d90063460",
+  "title": "Electrochemical α-Aminoalkylation of Cyclic Sulfamidate Imines with Tertiary Anilines.",
+  "authors": [
+   "Arpit",
+   "Nagare YK",
+   "Singh D",
+   "Kant R",
+   "Iype E",
+   "Ohshita J",
+   "Kumar I."
+  ],
+  "journal": "Organic letters",
+  "publisher": "",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.1021/acs.orglett.6c04745",
+  "url": "https://doi.org/10.1021/acs.orglett.6c04745",
+  "source": "europepmc",
+  "categories": [
+   "Anodic Oxidation",
+   "Cell Design & Electrodes",
+   "Flow Electrosynthesis & Scale-up",
+   "Green & Sustainable Electrosynthesis",
+   "Decarboxylative & Radical Reactions"
+  ],
+  "tags": [
+   "Anodic Oxidation",
+   "Gram-Scale",
+   "Oxidant-Free",
+   "Radical Chemistry",
+   "Substrate Scope",
+   "Undivided Cell"
+  ],
+  "relevance_score": 91,
+  "affiliations": [],
+  "added": "2026-12-11"
+ },
+ {
+  "id": "83c94e68e23879b0",
+  "title": "Membrane Electrode Assembly for High-Current-Density 1,4-Butanediol Electrosynthesis from Ethylene and Water.",
+  "authors": [
+   "Li AZ",
+   "Sun SN",
+   "Zheng HL",
+   "Li RP",
+   "Yuan BJ",
+   "Dong H",
+   "Tang C",
+   "Chen Z",
+   "Li BJ",
+   "Duan H."
+  ],
+  "journal": "Journal of the American Chemical Society",
+  "publisher": "",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.1021/jacs.6c18639",
+  "url": "https://doi.org/10.1021/jacs.6c18639",
+  "source": "europepmc",
+  "categories": [
+   "Paired Electrolysis"
+  ],
+  "tags": [
+   "Electrolysis",
+   "Electrosynthesis",
+   "Paired Electrolysis"
+  ],
+  "relevance_score": 68,
+  "affiliations": [],
+  "added": "2026-12-11"
+ },
+ {
   "id": "84e9d89482b1260b",
   "title": "Electrochemically Divergent α-C-H Halogenation of Ketimines.",
   "authors": [
@@ -26,6 +98,87 @@
   "relevance_score": 48,
   "affiliations": [],
   "added": "2026-12-10"
+ },
+ {
+  "id": "82c62b4085b970af",
+  "title": "DDirect α-Deuteration of Secondary Benzylic Alcohols by Paired Electrolysis",
+  "authors": [
+   "Jonathan Lebelt",
+   "Luc Eibenstein",
+   "Kanak Kanti Das",
+   "Tanja Gulder"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-10",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15013726/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15013726/v1",
+  "source": "openalex",
+  "categories": [
+   "Paired Electrolysis",
+   "Anodic Oxidation",
+   "Cell Design & Electrodes"
+  ],
+  "tags": [
+   "Anodic Oxidation",
+   "Electrolysis",
+   "Graphite Electrode",
+   "One-Pot",
+   "Paired Electrolysis",
+   "Undivided Cell"
+  ],
+  "relevance_score": 90,
+  "affiliations": [
+   "Saarland University",
+   "Leipzig University",
+   "Helmholtz Centre for Infection Research",
+   "Helmholtz Institute for Pharmaceutical Research Saarland"
+  ],
+  "added": "2026-12-11"
+ },
+ {
+  "id": "31907cbb3e738f74",
+  "title": "Electrochemical Cyclisation of Bis Nucleophiles with Isocyanides: TBAI Mediated Synthesis of 2 Aminoquinazolines, 2-Aminobenzoxazines, and 2-Aminoquinazolinones",
+  "authors": [
+   "Thounaojam A Devi",
+   "Kamal Kant",
+   "Ahanthem Sonia",
+   "Sandeep Pareek",
+   "Jyoti Jyoti",
+   "Subhadip Pal",
+   "Virender Singh",
+   "Kavya S. Keremane",
+   "Nagaraju Vodnala",
+   "Chandi C. Malakar",
+   "Esam M. Al-Shaebi"
+  ],
+  "journal": "Synthesis",
+  "publisher": "Thieme Medical Publishers (Germany)",
+  "published": "2026-12-10",
+  "year": 2026,
+  "doi": "10.1055/a-3027-1502",
+  "url": "https://doi.org/10.1055/a-3027-1502",
+  "source": "openalex",
+  "categories": [
+   "Cell Design & Electrodes",
+   "Mechanism & Electroanalysis"
+  ],
+  "tags": [
+   "Mechanism",
+   "Platinum Electrode",
+   "Substrate Scope",
+   "Undivided Cell"
+  ],
+  "relevance_score": 66,
+  "affiliations": [
+   "National Institute of Technology Manipur",
+   "Central University of Punjab",
+   "Pennsylvania State University",
+   "Southern Methodist University",
+   "King Saud University"
+  ],
+  "added": "2026-12-11"
  },
  {
   "id": "f180e0ec57113fa9",
