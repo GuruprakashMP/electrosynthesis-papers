@@ -72,6 +72,135 @@
   "added": "2026-12-11"
  },
  {
+  "id": "6f6c23401f1e2921",
+  "title": "Evaluation of Ion-Selective Membranes in Nonaqueous Solvents for Use in Organic Electrosynthesis",
+  "authors": [
+   "Vinayak Sidana",
+   "Dillon T. Hofsommer",
+   "Stephanie L. Candelaria",
+   "Emily J. Rabe",
+   "Ryan Flores",
+   "Mathew R. Johnson",
+   "Luana Cardinale",
+   "Shannon S. Stahl"
+  ],
+  "journal": "ACS Electrochemistry",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.1021/acselectrochem.6c00452",
+  "url": "https://doi.org/10.1021/acselectrochem.6c00452",
+  "source": "openalex",
+  "categories": [
+   "Cross-Coupling & C-C Formation"
+  ],
+  "tags": [
+   "Electrosynthesis",
+   "Ni Catalysis",
+   "Organic Electrosynthesis"
+  ],
+  "relevance_score": 75,
+  "affiliations": [
+   "University of Wisconsin–Madison"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "59837e2b7dcbb392",
+  "title": "Recent Advances in 3d‐Metal Catalysis in Electro‐Organic Synthesis",
+  "authors": [
+   "Riddhima Talwar",
+   "Prerna Mahajan",
+   "Madhubala",
+   "Sushobhan Chowdhury"
+  ],
+  "journal": "European Journal of Organic Chemistry",
+  "publisher": "Wiley",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.1002/ejoc.70976",
+  "url": "https://doi.org/10.1002/ejoc.70976",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis"
+  ],
+  "relevance_score": 42,
+  "affiliations": [
+   "Guru Gobind Singh Indraprastha University"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "016a9d7e557eec5a",
+  "title": "Direct Synthesis of N -Fluorosulfonamides via Electrochemical Benzylic C–H/C–C Bond Amination",
+  "authors": [
+   "Fumei Ke",
+   "Yanlin Zhang",
+   "Yexin Wang",
+   "Hongyu Li",
+   "Kaixuan Yang",
+   "Leilei Shi",
+   "Tao Shen"
+  ],
+  "journal": "CCS Chemistry",
+  "publisher": "Chinese Chemical Society",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.31635/ccschem.026.202608637",
+  "url": "https://doi.org/10.31635/ccschem.026.202608637",
+  "source": "openalex",
+  "categories": [
+   "Anodic Oxidation",
+   "Late-Stage Functionalization & Medicinal Chemistry",
+   "Green & Sustainable Electrosynthesis"
+  ],
+  "tags": [
+   "Anodic Oxidation",
+   "Atom Economy",
+   "Medicinal Chemistry",
+   "One-Pot"
+  ],
+  "relevance_score": 63,
+  "affiliations": [
+   "Institute of Coal Chemistry"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "eeb4dbe7457804dd",
+  "title": "Multipurpose Bayesian Optimization across Electrosynthesis and Electroanalysis",
+  "authors": [
+   "Guillaume Hopsort",
+   "Clara Vega",
+   "Elia Savino",
+   "Florian Lukas",
+   "Timothy Noël"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-10",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15013783/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15013783/v1",
+  "source": "openalex",
+  "categories": [
+   "C-H Functionalization"
+  ],
+  "tags": [
+   "Electrochemical C-H",
+   "Electrosynthesis",
+   "Organic Electrosynthesis"
+  ],
+  "relevance_score": 66,
+  "affiliations": [
+   "University of Amsterdam"
+  ],
+  "added": "2026-12-12"
+ },
+ {
   "id": "84e9d89482b1260b",
   "title": "Electrochemically Divergent α-C-H Halogenation of Ketimines.",
   "authors": [
