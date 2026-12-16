@@ -33,6 +33,40 @@
   "added": "2026-12-10"
  },
  {
+  "id": "895263c6c2a20151",
+  "title": "Electroanalytics-driven workflow for reaction development applied to the flow electrosynthesis of stabilized diazo compounds",
+  "authors": [
+   "Filippo Begal",
+   "Jens Tübke",
+   "Evelien Renders",
+   "Peter JJA Buijnsters",
+   "Bingqing Tang",
+   "D. Bošković",
+   "Gonzalo Antonio Araya Vargas",
+   "Alexander X. Jones",
+   "Robin Kunkel"
+  ],
+  "journal": "Reaction Chemistry & Engineering",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6re00430j",
+  "url": "https://doi.org/10.1039/d6re00430j",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Fraunhofer Institute for Chemical Technology",
+   "Janssen (Belgium)"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "4cfc8d28fe7e829c",
   "title": "MOF‐Based Catalysts Enabling Energy‐Efficient Paired Electrolysis through Alternative Anodic Oxidation Reactions",
   "authors": [
@@ -67,6 +101,46 @@
   "added": "2026-12-12"
  },
  {
+  "id": "4bcb086ee61b883d",
+  "title": "Halogen-regulated dynamic reconstruction of Cu-based perovskites enables selective CO 2 electroreduction to C 2+ products",
+  "authors": [
+   "Huiying Jiang",
+   "Tao Li",
+   "Hongming Li",
+   "Haoran Sui",
+   "Daoqi Chen",
+   "Zhou Chen",
+   "Jianhui Li",
+   "Xiaodong Yi",
+   "Quan Yuan",
+   "Lizhong Zhang",
+   "Abdullah N. Alodhayb",
+   "Zhihao Zhang",
+   "Jintang Li"
+  ],
+  "journal": "Chemical Communications",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cc06109e",
+  "url": "https://doi.org/10.1039/d6cc06109e",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis"
+  ],
+  "relevance_score": 42,
+  "affiliations": [
+   "Xiamen University",
+   "Sungkyunkwan University",
+   "Changji University",
+   "King Saud University"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "493e3afc9406d221",
   "title": "Alternating current electrocatalytic asymmetric reductive coupling",
   "authors": [
@@ -96,5 +170,34 @@
   "relevance_score": 66,
   "affiliations": [],
   "added": "2026-11-14"
+ },
+ {
+  "id": "1f4ff9b76fcafe67",
+  "title": "Advancing selective anodic oxidation in acidic media: rational design of additives and operating conditions for high-efficiency persulphate electrosynthesis",
+  "authors": [
+   "Mehala Thirumurugan",
+   "Malini Rajendran",
+   "Subramanyan Vasudevan"
+  ],
+  "journal": "Reaction Chemistry & Engineering",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6re00371k",
+  "url": "https://doi.org/10.1039/d6re00371k",
+  "source": "openalex",
+  "categories": [
+   "Anodic Oxidation"
+  ],
+  "tags": [
+   "Anodic Oxidation",
+   "Electrosynthesis"
+  ],
+  "relevance_score": 66,
+  "affiliations": [
+   "Central Electrochemical Research Institute",
+   "Academy of Scientific and Innovative Research"
+  ],
+  "added": "2026-12-16"
  }
 ]

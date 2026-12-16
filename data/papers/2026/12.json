@@ -38,6 +38,100 @@
   "added": "2026-12-16"
  },
  {
+  "id": "841c363cab3bb53f",
+  "title": "Electrochemical Characterization and Optical Properties of an Azulene Derivative: Experimental and DFT Study",
+  "authors": [
+   "Lorena Martin",
+   "Madalina Hrubaru",
+   "Mihaela Cristea",
+   "Amalia Ștefaniu",
+   "Alina-Giorgiana Brotea",
+   "Eleonora-Mihaela Ungureanu"
+  ],
+  "journal": "Symmetry",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.3390/sym18122118",
+  "url": "https://doi.org/10.3390/sym18122118",
+  "source": "openalex",
+  "categories": [
+   "Anodic Oxidation",
+   "Cathodic Reduction",
+   "Cell Design & Electrodes",
+   "Mechanism & Electroanalysis"
+  ],
+  "tags": [
+   "Anodic Oxidation",
+   "Cathodic Reduction",
+   "Cyclic Voltammetry",
+   "DFT",
+   "Glassy Carbon",
+   "Supporting Electrolyte"
+  ],
+  "relevance_score": 76,
+  "affiliations": [
+   "Universitatea Națională de Știință și Tehnologie Politehnica București",
+   "National Institute For Chemical Pharmaceutical Research and Development",
+   "Ovidius University"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "7d3919a40b08d756",
+  "title": "Beyond C–C Coupling: Engineering the Fate of Intermediates for Selective eCO2RR-to-C2 Electrosynthesis",
+  "authors": [
+   "Jumaa A. Aseeri",
+   "Abdullah Mohammed Al-Mayouf"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1016/j.ijhydene.2026.159220",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159220",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "King Saud University"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "686f3d95721cb2b9",
+  "title": "Challenges and Opportunities for Redox-Active Polyoxometalates: From Electron Storage to Electrocatalysis and Electrosynthesis",
+  "authors": [
+   "Kristin Sellmann",
+   "Julius Wetzel",
+   "Boris Mashtakov",
+   "Carsten Streb"
+  ],
+  "journal": "ACS Central Science",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1021/acscentsci.6c01543",
+  "url": "https://doi.org/10.1021/acscentsci.6c01543",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "Johannes Gutenberg University Mainz"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "5eca23eddf1d5e9d",
   "title": "Direct electrochemical reductive amination of aliphatic and aromatic carbonyl substrates using a zinc cathode",
   "authors": [
@@ -94,6 +188,42 @@
   "affiliations": [
    "Beijing University of Technology",
    "Liaocheng University"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "1d723de1f7fbef71",
+  "title": "Electrophotocatalytic depolymerization of commercial poly(methyl methacrylate)",
+  "authors": [
+   "Xiang-Kui He",
+   "Shuai Tan",
+   "Teng Chen",
+   "xuan jiang",
+   "Yong Jin Tang"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-14",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15014026/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15014026/v1",
+  "source": "openalex",
+  "categories": [
+   "Electrophotochemistry",
+   "Flow Electrosynthesis & Scale-up",
+   "Decarboxylative & Radical Reactions"
+  ],
+  "tags": [
+   "Electrophotocatalysis",
+   "Gram-Scale",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 53,
+  "affiliations": [
+   "University of Chinese Academy of Sciences",
+   "Chinese Academy of Sciences",
+   "Shanghai Institute of Organic Chemistry",
+   "State Key Laboratory of Organometallic Chemistry"
   ],
   "added": "2026-12-16"
  },
