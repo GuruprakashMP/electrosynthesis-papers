@@ -1,5 +1,103 @@
 [
  {
+  "id": "e06c08da6353435d",
+  "title": "Dynamic Reconstruction of a Nickel-Zinc Metal-Organic Framework Drives Synergistic Aminoxyl/Iodine-Mediated Electrocatalytic Ammoxidation of Alcohols to Nitriles.",
+  "authors": [
+   "Chunyan Xu",
+   "Junhao Wang",
+   "Lihao Liu",
+   "Jiafei Gao",
+   "Jiahui He",
+   "Yuhang Wang",
+   "Yanan Bian",
+   "Jun Hu",
+   "Sixuan She",
+   "Xing Zhong",
+   "Jianguo Wang"
+  ],
+  "journal": "Angewandte Chemie (International ed. in English)",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1002/anie-26-24201",
+  "url": "https://doi.org/10.1002/anie-26-24201",
+  "source": "pubmed",
+  "categories": [
+   "Mechanism & Electroanalysis",
+   "Flow Electrosynthesis & Scale-up",
+   "Mediated & Indirect Electrolysis"
+  ],
+  "tags": [
+   "Electrogenerated Species",
+   "Electrosynthesis",
+   "Scale-up",
+   "TEMPO"
+  ],
+  "relevance_score": 64,
+  "affiliations": [],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "5eca23eddf1d5e9d",
+  "title": "Direct electrochemical reductive amination of aliphatic and aromatic carbonyl substrates using a zinc cathode",
+  "authors": [
+   "Kissel S",
+   "Perner M",
+   "Narobe R",
+   "Klein M",
+   "Cezanne B",
+   "Schnieders P",
+   "Derdau V",
+   "Waldvogel S."
+  ],
+  "journal": "Chemical science",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "",
+  "url": "https://europepmc.org/article/PMC/PMC13866047",
+  "source": "europepmc",
+  "categories": [
+   "Cathodic Reduction"
+  ],
+  "tags": [
+   "Electroreductive"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "6d6b58da939e2f5f",
+  "title": "Paired Electrolysis Unlocks DMSO- d 6 as a Precursor to Trideuteromethylthiolate Anion (CD3S–)",
+  "authors": [
+   "Dengchao Wei",
+   "Jixi Wang",
+   "Kun Xu",
+   "Cheng-Chu Zeng"
+  ],
+  "journal": "Organic Letters",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-14",
+  "year": 2026,
+  "doi": "10.1021/acs.orglett.6c04473",
+  "url": "https://doi.org/10.1021/acs.orglett.6c04473",
+  "source": "openalex",
+  "categories": [
+   "Paired Electrolysis"
+  ],
+  "tags": [
+   "Electrolysis",
+   "Paired Electrolysis"
+  ],
+  "relevance_score": 55,
+  "affiliations": [
+   "Beijing University of Technology",
+   "Liaocheng University"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "fd69388d90063460",
   "title": "Electrochemical α-Aminoalkylation of Cyclic Sulfamidate Imines with Tertiary Anilines.",
   "authors": [
