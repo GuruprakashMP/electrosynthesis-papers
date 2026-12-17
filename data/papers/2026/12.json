@@ -1,5 +1,132 @@
 [
  {
+  "id": "dc7ea1a4f1a83ffc",
+  "title": "Sustainable Electrosynthesis of Heteroarylglycines",
+  "authors": [],
+  "journal": "Synfacts",
+  "publisher": "Georg Thieme Verlag",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1055/a-3000-4895",
+  "url": "https://doi.org/10.1055/a-3000-4895",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "ceb4781615fcd94e",
+  "title": "Hydrodeoxygenation and Deoxygenative Alkylation of Phenols by Linear Paired Electrolysis",
+  "authors": [],
+  "journal": "Synfacts",
+  "publisher": "Georg Thieme Verlag",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1055/a-3000-6314",
+  "url": "https://doi.org/10.1055/a-3000-6314",
+  "source": "openalex",
+  "categories": [
+   "Paired Electrolysis"
+  ],
+  "tags": [
+   "Electrolysis",
+   "Paired Electrolysis"
+  ],
+  "relevance_score": 49,
+  "affiliations": [],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "981e7a1c9b27a4e4",
+  "title": "Rapid Alternating Polarity Kolbe Coupling for Renewable Chemical Production",
+  "authors": [
+   "Enerelt Burentugs",
+   "Charles C Fields",
+   "Ivan Gutierrez Najera",
+   "Rachel D. Davidson",
+   "Raúl F. Lobo"
+  ],
+  "journal": "ACS Sustainable Chemistry & Engineering",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1021/acssuschemeng.6c08132",
+  "url": "https://doi.org/10.1021/acssuschemeng.6c08132",
+  "source": "openalex",
+  "categories": [
+   "Decarboxylative & Radical Reactions",
+   "Anodic Oxidation",
+   "Cell Design & Electrodes",
+   "Mechanism & Electroanalysis"
+  ],
+  "tags": [
+   "Anodic Oxidation",
+   "Cyclic Voltammetry",
+   "Electrolysis",
+   "Kolbe Electrolysis",
+   "RVC Electrode"
+  ],
+  "relevance_score": 79,
+  "affiliations": [
+   "University of Delaware"
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "97b3d36825cfe625",
+  "title": "Electrosynthesis Expands C4-Functionalized Pyrazole Chemical Space",
+  "authors": [],
+  "journal": "Synfacts",
+  "publisher": "Georg Thieme Verlag",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1055/a-3000-6708",
+  "url": "https://doi.org/10.1055/a-3000-6708",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "753772b98b4305d5",
+  "title": "Phosphoric acid-catalyzed enantioselective electrosynthesis of pyrroloindoline alkaloids",
+  "authors": [
+   "Chang Guo"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.5281/zenodo.25270801",
+  "url": "https://doi.org/10.5281/zenodo.25270801",
+  "source": "openalex",
+  "categories": [
+   "Asymmetric Electrosynthesis",
+   "Natural Product & Total Synthesis"
+  ],
+  "tags": [
+   "Alkaloids",
+   "Electrosynthesis",
+   "Enantioselective Electrosynthesis",
+   "Enantioselectivity"
+  ],
+  "relevance_score": 87,
+  "affiliations": [],
+  "added": "2026-12-17"
+ },
+ {
   "id": "e06c08da6353435d",
   "title": "Dynamic Reconstruction of a Nickel-Zinc Metal-Organic Framework Drives Synergistic Aminoxyl/Iodine-Mediated Electrocatalytic Ammoxidation of Alcohols to Nitriles.",
   "authors": [
