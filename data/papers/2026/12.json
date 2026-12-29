@@ -1,5 +1,75 @@
 [
  {
+  "id": "ffb3dda643d07497",
+  "title": "One Electrochemical Platform, Multiple Activation Pathways: Convergent Paired Electrosynthesis of Remote C(sp3)–S and C(sp3)–Se Functionalized Enones",
+  "authors": [
+   "Pooja Sah",
+   "Ireneusz Tomczyk",
+   "Farwa Asif",
+   "Katarzyna Dorota Zawada",
+   "Katarzyna Rybicka-Jasińska"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-28",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15014931/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15014931/v1",
+  "source": "openalex",
+  "categories": [
+   "Cell Design & Electrodes",
+   "Mechanism & Electroanalysis"
+  ],
+  "tags": [
+   "Cyclic Voltammetry",
+   "Electrolysis",
+   "Electrosynthesis",
+   "Undivided Cell"
+  ],
+  "relevance_score": 77,
+  "affiliations": [
+   "Institute of Organic Chemistry",
+   "Medical University of Warsaw"
+  ],
+  "added": "2026-12-29"
+ },
+ {
+  "id": "a55276ecb3761710",
+  "title": "Electroche(Mn)istry: Organic Electrochemical Transformations Mediated by Manganese",
+  "authors": [
+   "Benjamin R. O’Donoghue",
+   "V. Kishore Kumar Pampana",
+   "Ian J. S. Fairlamb",
+   "Jason Martin Lynam",
+   "Charlotte E. Willans",
+   "Gerard P. McGlacken"
+  ],
+  "journal": "European Journal of Organic Chemistry",
+  "publisher": "Wiley",
+  "published": "2026-12-27",
+  "year": 2026,
+  "doi": "10.1002/ejoc.71065",
+  "url": "https://doi.org/10.1002/ejoc.71065",
+  "source": "openalex",
+  "categories": [
+   "Mediated & Indirect Electrolysis",
+   "Late-Stage Functionalization & Medicinal Chemistry"
+  ],
+  "tags": [
+   "Alkenes",
+   "Electrosynthesis",
+   "Medicinal Chemistry",
+   "Redox Mediator",
+   "Regioselectivity"
+  ],
+  "relevance_score": 75,
+  "affiliations": [
+   "University College Cork",
+   "University of York"
+  ],
+  "added": "2026-12-29"
+ },
+ {
   "id": "1e6b1ec87bf26ee1",
   "title": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
   "authors": [
