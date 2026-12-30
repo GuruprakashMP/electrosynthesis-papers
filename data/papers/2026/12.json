@@ -1,5 +1,34 @@
 [
  {
+  "id": "fee0a2a43ec4b286",
+  "title": "Solvent Effects on Organic Reduction Potentials: Blind Test of a Machine-Learned Model",
+  "authors": [
+   "Egor V. Fursov",
+   "Tatiana D. Molotkova",
+   "Alexander S. Novikov"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-29",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15015146/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15015146/v1",
+  "source": "openalex",
+  "categories": [
+   "Mechanism & Electroanalysis"
+  ],
+  "tags": [
+   "Electrosynthesis",
+   "Reduction Potential"
+  ],
+  "relevance_score": 41,
+  "affiliations": [
+   "ITMO University",
+   "Immanuel Kant Baltic Federal University"
+  ],
+  "added": "2026-12-30"
+ },
+ {
   "id": "ffb3dda643d07497",
   "title": "One Electrochemical Platform, Multiple Activation Pathways: Convergent Paired Electrosynthesis of Remote C(sp3)–S and C(sp3)–Se Functionalized Enones",
   "authors": [
@@ -32,6 +61,76 @@
    "Medical University of Warsaw"
   ],
   "added": "2026-12-29"
+ },
+ {
+  "id": "5ec2656f1b3fd760",
+  "title": "Pulsed Electrolysis‐Driven Dynamic Reconstruction of Mn–CoSe 2 Into CoOOH@Mn–CoSe 2 for Efficient H 2 O 2 Electrosynthesis",
+  "authors": [
+   "Yan Sun",
+   "Haiyan Jing",
+   "Ziran Niu",
+   "Yue Cao",
+   "Zhu Liu",
+   "Yuhou Pei",
+   "Yingying Lü",
+   "Bing Zhang",
+   "Xiang Ling"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-28",
+  "year": 2026,
+  "doi": "10.1002/anie.3046108",
+  "url": "https://doi.org/10.1002/anie.3046108",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrolysis",
+   "Electrosynthesis"
+  ],
+  "relevance_score": 45,
+  "affiliations": [
+   "Zhejiang University",
+   "State Key Laboratory of Chemical Engineering"
+  ],
+  "added": "2026-12-30"
+ },
+ {
+  "id": "22187bab14abad79",
+  "title": "Oxidative Electrosynthesis of Formamide Using Molecular Nickel Phthalocyanine Catalysts",
+  "authors": [
+   "J. A. Wagner",
+   "Morgan J. McKee",
+   "Oscar Ewert",
+   "Farzaneh Farzinpour",
+   "Jost Heise",
+   "Bruno Manzolli Rodrigues",
+   "Celine Schönewald",
+   "Florian Kraus",
+   "Adam Slabon",
+   "Nikolay Kornienko"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-28",
+  "year": 2026,
+  "doi": "10.1002/anie.6805525",
+  "url": "https://doi.org/10.1002/anie.6805525",
+  "source": "openalex",
+  "categories": [
+   "General Electrosynthesis"
+  ],
+  "tags": [
+   "Electrosynthesis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "University of Bonn",
+   "University of Wuppertal"
+  ],
+  "added": "2026-12-30"
  },
  {
   "id": "a55276ecb3761710",
@@ -68,6 +167,41 @@
    "University of York"
   ],
   "added": "2026-12-29"
+ },
+ {
+  "id": "069d9127aa9ded47",
+  "title": "Modulating persulfate electrosynthesis at boron-doped diamond anodes: roles of interfacial cations, competing anions, and depolarizer",
+  "authors": [
+   "Yubo Zhao",
+   "Yingyun Li",
+   "Guanjun Sun",
+   "Xifeng Wang",
+   "Yi Zhou",
+   "Yi Xu",
+   "Liangjie Wang",
+   "Huazhang Zhao"
+  ],
+  "journal": "Journal of Electroanalytical Chemistry",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-27",
+  "year": 2026,
+  "doi": "10.1016/j.jelechem.2026.120892",
+  "url": "https://doi.org/10.1016/j.jelechem.2026.120892",
+  "source": "openalex",
+  "categories": [
+   "Cell Design & Electrodes"
+  ],
+  "tags": [
+   "BDD Electrode",
+   "Electrosynthesis"
+  ],
+  "relevance_score": 58,
+  "affiliations": [
+   "Shandong Jianzhu University",
+   "Peking University",
+   "Shanxi University"
+  ],
+  "added": "2026-12-30"
  },
  {
   "id": "1e6b1ec87bf26ee1",
